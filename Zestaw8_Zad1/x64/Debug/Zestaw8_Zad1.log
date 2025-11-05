@@ -1,0 +1,13 @@
+﻿  Zestaw8_WZ.cpp
+C:\Users\Wojtek\Desktop\Studia\INF_FIFi_23_24\Obiektowe C++\Projects\Zestaw8_Zad1\Zestaw8_WZ.cpp(15,17): warning C4244: "argument": konwersja z "double" do "T", możliwa utrata danych
+          with
+          [
+              T=int
+          ]
+C:\Users\Wojtek\Desktop\Studia\INF_FIFi_23_24\Obiektowe C++\Projects\Zestaw8_Zad1\Zestaw8_WZ.cpp(138): message : zobacz odwołanie do kompilowanego tworzenia wystąpienia „double integrate<Expr<int,Variable<T>>>(F,double,double,double)” funkcji szablon
+          with
+          [
+              T=int,
+              F=Expr<int,Variable<int>>
+          ]
+  Zestaw8_Zad1.vcxproj -> C:\Users\Wojtek\Desktop\Studia\INF_FIFi_23_24\Obiektowe C++\Projects\Zestaw8_Zad1\x64\Debug\Zestaw8_Zad1.exe

@@ -1,0 +1,3 @@
+﻿  Zad2.cpp
+C:\Users\Wojtek\Desktop\Studia\INF_FIFi_23_24\Obiektowe C++\Projects\Zestaw4_Zad2\Zad2.cpp(36,27): warning C4267: "inicjowanie": konwersja z "size_t" do "int", możliwa utrata danych
+  Zestaw4_Zad2.vcxproj -> C:\Users\Wojtek\Desktop\Studia\INF_FIFi_23_24\Obiektowe C++\Projects\Zestaw4_Zad2\x64\Debug\Zestaw4_Zad2.exe

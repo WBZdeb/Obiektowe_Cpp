@@ -1,0 +1,12 @@
+﻿  Zestaw1.cpp
+C:\Users\Wojtek\Desktop\Studia\INF_FIFi_23_24\Obiektowe C++\Projects\Zestaw1\Zestaw1.cpp(78,35): warning C4244: "argument": konwersja z "double" do "T", możliwa utrata danych
+          with
+          [
+              T=int
+          ]
+C:\Users\Wojtek\Desktop\Studia\INF_FIFi_23_24\Obiektowe C++\Projects\Zestaw1\Zestaw1.cpp(78,32): warning C4244: "argument": konwersja z "double" do "T", możliwa utrata danych
+          with
+          [
+              T=int
+          ]
+  Zestaw1.vcxproj -> C:\Users\Wojtek\Desktop\Studia\INF_FIFi_23_24\Obiektowe C++\Projects\Zestaw1\x64\Debug\Zestaw1.exe
